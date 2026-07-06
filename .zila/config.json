@@ -1,0 +1,10 @@
+{
+  "curriculumPath": "C:\\Users\\My PC\\Dev\\ml_internship\\tui\\final\\beta\\zila\\sample-curriculum",
+  "student": "rawlingsnsame",
+  "embeddingModel": "all-MiniLM-L6-v2",
+  "llmModels": [
+    "google/gemini-2.5-flash",
+    "openai/gpt-4o-mini",
+    "meta-llama/llama-3.3-70b-instruct"
+  ]
+}
